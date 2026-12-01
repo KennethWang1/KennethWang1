@@ -2,7 +2,7 @@
 
 I'm studying Computer Science and Finance at the **University of Waterloo**. I build full-stack web apps, ML experiments and the occasional piece of hardware. Currently, I've been building tools at Marble Investments and working on other passion projects.
 
-| now | learning | ask me about |
+| Currently doing | Learning | Ask me about |
 | --- | --- | --- |
 | Investment visualization tools with Next.js and MongoDB | Fintech, systems design, ML | Fintech, markets, ML or really anything! |
 
